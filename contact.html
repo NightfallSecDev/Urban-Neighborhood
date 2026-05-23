@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Urban Neighborhood Real Estate</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">URBAN<span>HOOD</span></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="about.html">Agency</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Let's Talk.</h1>
+        <p style="margin-top: 1rem; font-size: 1.2rem; opacity: 0.9;">Schedule a tour or discuss your commercial needs.</p>
+    </header>
+
+    <main class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Headquarters</h2>
+                <div style="margin-bottom: 2rem; line-height: 1.8;">
+                    <strong>Urban Hood Agency</strong><br>
+                    101 Concrete Blvd, Suite 400<br>
+                    Metropolis Matrix, NY 10001
+                </div>
+                
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Direct Line</h3>
+                <p style="margin-bottom: 2rem; font-size: 1.2rem; color: var(--safety-orange); font-weight: 600;">+1 (555) 019-8472</p>
+
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Email</h3>
+                <p>inquiries@urbanhood.agency</p>
+            </div>
+            
+            <div class="contact-form-container">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent to the Urban Hood team.');">
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Interest (e.g. Commercial Space, Loft)">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell us about your timeline and requirements..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">URBAN<span>HOOD</span></div>
+            <p>&copy; 2026 Urban Neighborhood Real Estate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties - Urban Neighborhood Real Estate</title>
+    <meta name="description" content="Explore commercial spaces, rental agencies, and modern apartment complexes in the Urban Neighborhood.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">URBAN<span>HOOD</span></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="about.html">Agency</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="split-layout">
+        <!-- Sticky Left Panel: Property Specs -->
+        <aside class="panel-left">
+            <div class="property-specs" id="property-specs">
+                <h1 class="spec-header">Lumina Residences</h1>
+                <div class="spec-price">$4,500 / mo</div>
+                
+                <div class="spec-details">
+                    <div class="spec-item">
+                        <div class="spec-label">Bedrooms</div>
+                        <div class="spec-value">2 Beds</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Bathrooms</div>
+                        <div class="spec-value">2 Baths</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Square Feet</div>
+                        <div class="spec-value">1,250 sqft</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Status</div>
+                        <div class="spec-value">Available Now</div>
+                    </div>
+                </div>
+
+                <p style="margin-bottom: 1.5rem; line-height: 1.6; color: var(--text-main);">
+                    A stunning modern apartment complex located in the heart of the energetic urban district. Featuring industrial concrete accents, floor-to-ceiling soundproof glass, and smart-home climate control integrations. 
+                </p>
+                <p style="margin-bottom: 2rem; line-height: 1.6; color: var(--text-main);">
+                    Residents enjoy immediate, walkable access to major transit hubs, premium third-wave cafes, and exclusive fitness centers. The building includes a 24/7 concierge, secured underground parking, and a communal rooftop lounge overlooking the city skyline. Hover over the media cards to view alternative commercial and residential spaces within our portfolio, or utilize the Matrix Calculator below to measure walking distances to local amenities.
+                </p>
+
+                <div class="calc-engine" id="calc-engine">
+                    <div class="calc-title">Neighborhood Matrix Calculator</div>
+                    <div class="calc-result">
+                        <span>Hover over amenities to calculate travel time</span>
+                    </div>
+                </div>
+
+                <div style="margin-top: 3rem; display: flex; gap: 1rem;">
+                    <button class="btn">Schedule Tour</button>
+                    <button class="btn btn-secondary">Download Specs</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Scrolling Right Panel: Media & Matrix -->
+        <main class="panel-right">
+            <!-- Interactive Map Matrix -->
+            <div class="map-container" id="map-matrix" data-property-lat="40.7128" data-property-lng="-74.0060">
+                <!-- Pins are injected via JS -->
+            </div>
+
+            <!-- Rich Environmental Media -->
+            <div class="media-matrix">
+                <div class="media-card" onmouseover="updateProperty('The Foundry Loft', '$3,200 / mo', '1 Bed', '1 Bath', '850 sqft')">
+                    <img src="assets/apartment_interior_1779561665852.png" alt="Minimalist apartment interior">
+                    <div class="media-overlay">
+                        <h3>Minimalist Concrete Loft</h3>
+                        <p>Floor-to-ceiling views of the cityscape.</p>
+                    </div>
+                </div>
+                
+                <div class="media-card" onmouseover="updateProperty('Commercial Space 101', '$8,500 / mo', 'Open Plan', '2 Baths', '3,000 sqft')">
+                    <img src="assets/commercial_space_1779561631730.png" alt="Modern commercial space">
+                    <div class="media-overlay">
+                        <h3>Tech District Commercial Space</h3>
+                        <p>Ideal for creative agencies and startups.</p>
+                    </div>
+                </div>
+
+                <div class="media-card">
+                    <img src="assets/neighborhood_cafe_1779561648270.png" alt="Neighborhood Cafe">
+                    <div class="media-overlay">
+                        <h3>Vibrant Local Culture</h3>
+                        <p>Steps away from premium coffee and dining.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">URBAN<span>HOOD</span></div>
+            <p>&copy; 2026 Urban Neighborhood Real Estate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
